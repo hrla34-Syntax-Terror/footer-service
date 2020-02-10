@@ -9,8 +9,8 @@
   },
   "scripts": {
     "test": "jest",
-    "start": "node server/index.js",
-    "build": "webpack -d -w"
+    "start": "node init && node server/index.js",
+    "build": "node init && webpack -d -w"
   },
   "jest": {
     "testEnvironment": "node"
